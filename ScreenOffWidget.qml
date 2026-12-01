@@ -3,6 +3,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -58,7 +59,7 @@ PluginComponent {
                 }
             }
 
-            DankIcon {
+            DIcon {
                 anchors.fill: parent
                 name: "desktop_access_disabled"
                 color: Theme.primary

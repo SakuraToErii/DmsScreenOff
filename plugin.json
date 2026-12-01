@@ -9,7 +9,7 @@
     "component": "./ScreenOffWidget.qml",
     "icon": "desktop_access_disabled",
     "settings": "./ScreenOffSettings.qml",
-    "requires_dms": ">=1.2.0",
+    "requires_dms": ">=2.0.0",
     "requires": ["dms"],
     "permissions": ["settings_read", "settings_write", "process"]
 }
